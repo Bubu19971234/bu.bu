@@ -38,7 +38,7 @@ AI Som è lo strumento per ristoranti, enoteche e bar che vogliono un menù digi
 
 COSA FA
 • Carica il menù da PDF, foto o dal tuo sito: l'intelligenza artificiale lo legge e lo ordina per te.
-• Gli allergeni li confermi tu, piatto per piatto: non vengono mai dedotti.
+• Gli allergeni li confermi tu, dopo averli controllati: non vengono mai dedotti.
 • I clienti inquadrano il QR, scelgono i piatti e, se vogliono, ricevono il consiglio sul vino dalla tua carta, in pochi secondi e in 8 lingue.
 • Bartender: cocktail e birre consigliati in base ai gusti del cliente.
 • Vedi cosa cercano i clienti e quali vini scelgono.

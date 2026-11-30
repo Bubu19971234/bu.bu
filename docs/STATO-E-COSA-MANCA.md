@@ -36,6 +36,11 @@ Menù reale di una pizzeria: pieghevole a nove colonne, 121 piatti e 43 bevande.
 - **Indirizzo dell'app `app.ai-som.it`:** aggiunto al progetto dell'app su Vercel e agli indirizzi consentiti di Supabase. **Manca il record DNS su Register.it:** tipo CNAME, nome `app`, valore `7fd02500bd3b334f.vercel-dns-017.com.` Quando risponde: impostare `NEXT_PUBLIC_SITE_URL`, l'indirizzo principale di Supabase e quello aperto dalle app native, poi rifare la schermata Home per gli store.
 - **Materiale per gli store:** `MATERIALE-STORE.md` e pacchetto con 18 schermate, icone e immagine in evidenza.
 
+## Difetti dalla prova del titolare, corretti il 30/11
+- **Cambio del menù:** caricando un menù diverso i piatti si aggiungevano in coda a quelli di prima (nel locale di prova: 121 + 47), e il cliente vedeva ancora il vecchio. Ora si sceglie «Sostituisci» (predefinito) o «Aggiungi», per piatti e bevande; il vecchio si cancella solo dopo il salvataggio del nuovo. La schermata dice quante letture restano nel mese (3 al mese).
+- **Allergeni tutti insieme:** «Conferma tutti insieme» con avviso, elenco e dichiarazione di responsabilità. I piatti senza allergeni indicati entrano solo con una spunta a parte. Termini versione 6, articolo 10.
+- **Non fatto:** non c'è una colonna che distingua nel registro la conferma singola da quella di gruppo (si riconosce dall'orario uguale). Si può aggiungere con una piccola modifica al database.
+
 ## Ancora aperto
 1. ~~Stripe~~ **Chiuso il 27/11:** pagamento reale funzionante dalla produzione.
    - Prodotto «AI Som – Abbonamento» con 39,90 €/mese (`aisom_mensile`) e 390 €/anno (`aisom_annuale`); i prezzi vecchi da 35 e 350 € sono archiviati.
