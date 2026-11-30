@@ -30,6 +30,12 @@ Menù reale di una pizzeria: pieghevole a nove colonne, 121 piatti e 43 bevande.
 - **Termini di servizio:** descrivono solo AI Som. Marginalità (600 €/anno o 59 €/mese) e il piano unico (800 €/anno) vanno aggiunti dal legale: finché non ci sono, si vendono servizi che il contratto non descrive.
 - **Non fatto:** file orfani nell'archivio (da qui non si possono cancellare in modo pulito) e spostamento del database in un progetto dedicato (lavoro grosso, nessuna urgenza).
 
+## Prima dell'invio agli store (30/11)
+- **Sito vetrina** (`www.ai-som.it`): mostrava AI Som a 350 €/anno o 35 €/mese «IVA esclusa». Ora 39,90/390, prezzi finali, e «Prova gratis» porta alla registrazione dell'app.
+- **Termini e informativa versione 5:** aggiunti Marginalità (59/600) e il piano unico (800), i dati trattati con Marginalità e l'invio di fatture e bollette al fornitore dell'AI.
+- **Indirizzo dell'app `app.ai-som.it`:** aggiunto al progetto dell'app su Vercel e agli indirizzi consentiti di Supabase. **Manca il record DNS su Register.it:** tipo CNAME, nome `app`, valore `7fd02500bd3b334f.vercel-dns-017.com.` Quando risponde: impostare `NEXT_PUBLIC_SITE_URL`, l'indirizzo principale di Supabase e quello aperto dalle app native, poi rifare la schermata Home per gli store.
+- **Materiale per gli store:** `MATERIALE-STORE.md` e pacchetto con 18 schermate, icone e immagine in evidenza.
+
 ## Ancora aperto
 1. ~~Stripe~~ **Chiuso il 27/11:** pagamento reale funzionante dalla produzione.
    - Prodotto «AI Som – Abbonamento» con 39,90 €/mese (`aisom_mensile`) e 390 €/anno (`aisom_annuale`); i prezzi vecchi da 35 e 350 € sono archiviati.
