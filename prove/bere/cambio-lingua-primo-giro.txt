@@ -1,0 +1,60 @@
+
+=== menu: 26 testi in italiano
+en: html lang=en salvata=en | richieste di rete al cambio: nessuna | rimasti in italiano: 8 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva","Bartender"],"titolo":["Primi","Tagliata di manzo con rucola","Risotto ai funghi porcini","Tagliatelle al ragù"]}
+es: html lang=es salvata=es | richieste di rete al cambio: nessuna | rimasti in italiano: 8 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva","Bartender"],"titolo":["Primi","Tagliata di manzo con rucola","Risotto ai funghi porcini","Tagliatelle al ragù"]}
+fr: html lang=fr salvata=fr | richieste di rete al cambio: nessuna | rimasti in italiano: 7 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"titolo":["Primi","Tagliata di manzo con rucola","Risotto ai funghi porcini","Tagliatelle al ragù"]}
+de: html lang=de salvata=de | richieste di rete al cambio: nessuna | rimasti in italiano: 7 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"titolo":["Primi","Tagliata di manzo con rucola","Risotto ai funghi porcini","Tagliatelle al ragù"]}
+ru: html lang=ru salvata=ru | richieste di rete al cambio: nessuna | rimasti in italiano: 7 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"titolo":["Primi","Tagliata di manzo con rucola","Risotto ai funghi porcini","Tagliatelle al ragù"]}
+zh: html lang=zh salvata=zh | richieste di rete al cambio: nessuna | rimasti in italiano: 7 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"titolo":["Primi","Tagliata di manzo con rucola","Risotto ai funghi porcini","Tagliatelle al ragù"]}
+ar: html lang=ar salvata=ar dir=rtl | richieste di rete al cambio: nessuna | rimasti in italiano: 7 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"titolo":["Primi","Tagliata di manzo con rucola","Risotto ai funghi porcini","Tagliatelle al ragù"]}
+
+=== menu-cosa-bere: 42 testi in italiano
+=== menu-cosa-bere: ERRORE locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('button[aria-label="Lingua / Language"]').first()
+    - locator resolved to <button aria-label="Lingua / Languag
+
+=== da-bere-cocktail: 44 testi in italiano
+en: html lang=en salvata=en | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+es: html lang=es salvata=es | richieste di rete al cambio: nessuna | rimasti in italiano: 5 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"pulsante":["Vino"],"scheda":["Cremoso"]}
+fr: html lang=fr salvata=fr | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+de: html lang=de salvata=de | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+ru: html lang=ru salvata=ru | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+zh: html lang=zh salvata=zh | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+ar: html lang=ar salvata=ar dir=rtl | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+
+=== da-bere-tutti: 132 testi in italiano
+en: html lang=en salvata=en | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+es: html lang=es salvata=es | richieste di rete al cambio: nessuna | rimasti in italiano: 6 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"titolo":["Vino"],"scheda":["Equilibrio","Cremoso"]}
+fr: html lang=fr salvata=fr | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+de: html lang=de salvata=de | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+ru: html lang=ru salvata=ru | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+zh: html lang=zh salvata=zh | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+ar: html lang=ar salvata=ar dir=rtl | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+
+=== da-bere-riepilogo: 56 testi in italiano
+=== da-bere-riepilogo: ERRORE locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('button[aria-label="Lingua / Language"]').first()
+    - locator resolved to <button aria-label="Lingua / Languag
+
+=== sommelier: 20 testi in italiano
+en: html lang=it salvata=en | richieste di rete al cambio: nessuna | rimasti in italiano: 4 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"pulsante":["Bartender"]}
+es: html lang=it salvata=es | richieste di rete al cambio: nessuna | rimasti in italiano: 5 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"pulsante":["Bartender","Vino"]}
+fr: html lang=it salvata=fr | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+de: html lang=it salvata=de | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+ru: html lang=it salvata=ru | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+zh: html lang=it salvata=zh | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+ar: html lang=it salvata=ar dir=rtl | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+
+=== bartender: 46 testi in italiano
+en: html lang=it salvata=en | richieste di rete al cambio: nessuna | rimasti in italiano: 7 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"pulsante":["Gin","Vodka","Rum","Whisky"]}
+es: html lang=it salvata=es | richieste di rete al cambio: nessuna | rimasti in italiano: 8 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"pulsante":["Vino","Vodka","Whisky","Cremoso","Medio"]}
+fr: html lang=it salvata=fr | richieste di rete al cambio: nessuna | rimasti in italiano: 6 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"pulsante":["Gin","Vodka","Whisky"]}
+de: html lang=it salvata=de | richieste di rete al cambio: nessuna | rimasti in italiano: 6 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"],"pulsante":["Gin","Rum","Whisky"]}
+ru: html lang=it salvata=ru | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+zh: html lang=it salvata=zh | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+ar: html lang=it salvata=ar dir=rtl | richieste di rete al cambio: nessuna | rimasti in italiano: 3 → {"testo":["Anteprima visibile solo a te","· Per i clienti si attiva con l’abbonamento ·"],"link":["Attiva"]}
+
+lingua scelta nel menù, poi apro «da bere»: de | titolo: Getränke
+errori di pagina: nessuno
